@@ -1,5 +1,7 @@
 > **This repository has moved.** deps now lives at [github.com/open-component-model/deps](https://github.com/open-component-model/deps). This copy is archived and read-only; releases, issues and pull requests happen there.
 
+> **This repository has moved.** deps now lives at [github.com/open-component-model/deps](https://github.com/open-component-model/deps). This copy is archived and read-only; releases, issues and pull requests happen there.
+
 <p align="center">
   <img src="docs/assets/logo.svg" width="96" height="96" alt="deps logo">
 </p>
